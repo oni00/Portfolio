@@ -157,7 +157,12 @@ img { max-width: 100%; height: auto; display: block; }
     display: flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(135deg, #dbeafe 0%, #e0e7ff 100%);
+    background-image:
+        linear-gradient(rgba(219, 234, 254, 0.82), rgba(224, 231, 255, 0.82)),
+        url("documents/hero-background.gif");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
     padding-top: var(--header-height);
 }
 
